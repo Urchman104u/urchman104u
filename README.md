@@ -4,7 +4,7 @@ I build cloud infrastructure that is repeatable, secure by default and cheap to 
 🔭 Currently building: hands-on Azure IaC and pipeline projects (see the pinned repos below)
 💼 Open to: Cloud / DevOps / Platform Engineering roles
 📍 Based in Lagos, Nigeria · open to remote, hybrid or relocation
-📫 Reach me: LinkedIn · ahaiweuche@gmail.com
+📫 Reach me: LinkedIn · https://linkedin.com/in/uchechukwu-ogubunka · ahaiweuche@gmail.com
 ---
 🛠️ Tech stack
 Cloud & containers
