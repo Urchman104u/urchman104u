@@ -1,16 +1,27 @@
-## Hi there 👋
+Hi, I'm Uchechukwu 👋
+Cloud & DevOps Engineer · Azure · Kubernetes · IaC · CI/CD
 
-<!--
-**Urchman104u/urchman104u** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build cloud infrastructure that is repeatable, secure by default and cheap to run: everything as code, tested before it touches a real subscription, and deployed through pipelines rather than portal clicks.
 
-Here are some ideas to get you started:
+🔭 Currently building: hands-on Azure IaC projects (see the pinned repos below)
+💼 Open to: Cloud / DevOps / Platform Engineering roles
+📍 Based in [Lagos, Nigeria] · open to [remote / hybrid / relocation]
+📫 Reach me: https://linkedin.com/in/uchechukwu-ogubunka · ahaiweuche@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tech stack
+Cloud Azure
+Infrastructure as Code & config management Terraform Ansible
+CI/CD & DevSecOps GitHub Actions Azure DevOps Checkov TFLint
+Scripting & OS PowerShell Bash Python Windows Server Linux
+
+Tools Git VS Code
+
+📌 Featured projects
+Project	What it shows
+azure-private-windows-vm-iac	Private Windows Server 2022 VM on Azure with Terraform + Ansible (Java 21). No public IP, NSG-restricted access, Trusted Launch, 12 offline terraform test cases, TFLint + Checkov scanning, keyless OIDC plan pipeline.
+
+🧭 How I work
+Safe by default: private networking, least-privilege access, no secrets in code.
+Tested before deployed: linting, security scanning and unit tests run on every pull request.
+Cost-aware: auto-shutdown, right-sized SKUs and terraform destroy when the lab is done.
+Documented: every repo has an architecture diagram, a quick start and the design trade-offs.
