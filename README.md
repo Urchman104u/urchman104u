@@ -17,7 +17,6 @@ Scripting & OS PowerShell Bash Python Windows Server Linux
 Tools Git VS Code
 
 📌 Featured projects
-Project	What it shows
 azure-private-windows-vm-iac	Private Windows Server 2022 VM on Azure with Terraform + Ansible (Java 21). No public IP, NSG-restricted access, Trusted Launch, 12 offline terraform test cases, TFLint + Checkov scanning, keyless OIDC plan pipeline.
 
 🧭 How I work
