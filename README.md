@@ -34,8 +34,9 @@ Tools
 ---
 📌 Featured projects
 Project	What it shows
-azure-private-windows-vm-iac	Private Windows Server 2022 VM on Azure with Terraform + Ansible (Java 21). No public IP, NSG-restricted access, Trusted Launch, 12 offline `terraform test` cases, TFLint + Checkov scanning, keyless OIDC plan pipeline.
-azure-pipelines-templates	Reusable Azure DevOps YAML templates: Java/.NET/Node builds, Trivy scan gate, cosign signing with a Key Vault key, digest-pinned GitOps promotion to AKS via Argo CD, and IIS deploys with automatic rollback. Statically validated and linted in CI.
+| [aks-gitops-platform](https://github.com/Urchman104u/aks-gitops-platform) | Production-style AKS with Terraform + Argo CD GitOps: Gateway API, Kyverno policies, workload identity, cert-manager | Terraform · AKS · Argo CD · Kyverno |
+| [azure-private-windows-vm-iac](https://github.com/Urchman104u/azure-private-windows-vm-iac) |	Private Windows Server 2022 VM on Azure with Terraform + Ansible (Java 21). No public IP, NSG-restricted access, Trusted Launch, 12 offline `terraform test` cases, TFLint + Checkov scanning, keyless OIDC plan pipeline.
+| [azure-pipelines-templates](https://github.com/Urchman104u/azure-pipelines-templates) |	Reusable Azure DevOps YAML templates: Java/.NET/Node builds, Trivy scan gate, cosign signing with a Key Vault key, digest-pinned GitOps promotion to AKS via Argo CD, and IIS deploys with automatic rollback. Statically validated and linted in CI.
 ---
 🧭 How I work
 Safe by default: private networking, least-privilege access, no secrets in code.
